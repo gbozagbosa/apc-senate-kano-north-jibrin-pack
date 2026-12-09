@@ -1,0 +1,82 @@
+{
+  "title": "What an Olaiyo media pack does",
+  "intro": "This pack came from Olaiyo. Here is a short film on how the daily packs work.",
+  "more_link": "https://olaiyo.com/elections",
+  "more_label": "Learn more at olaiyo.com/elections",
+  "ai_note": "Made with AI.",
+  "blackouts": [
+    {
+      "from": "2027-01-15T00:00:00+01:00",
+      "to": "2027-01-17T00:00:00+01:00",
+      "label": "Presidential and National Assembly polls (date to be checked with INEC)"
+    },
+    {
+      "from": "2027-02-05T00:00:00+01:00",
+      "to": "2027-02-07T00:00:00+01:00",
+      "label": "Governorship and State Assembly polls (date to be checked with INEC)"
+    }
+  ],
+  "blackout_message": "This film is paused around polling day, as the law requires. Please check back after the polls close.",
+  "videos": [
+    {
+      "code": "P1A",
+      "name": "One crier. One language.",
+      "on": true,
+      "sources": {
+        "9x16": {
+          "drive": "12PsHZPnuRKZKPbhbboW0V2HWhNNexYaa"
+        }
+      }
+    },
+    {
+      "code": "P2A",
+      "name": "One striker. No team.",
+      "on": true,
+      "sources": {
+        "9x16": {
+          "drive": "1MQhL5mdHWEQwcMdQplPMf6MlhwBEi_pw"
+        }
+      }
+    },
+    {
+      "code": "P3A",
+      "name": "Rallies skip your stop.",
+      "on": true,
+      "sources": {
+        "9x16": {
+          "drive": "1WvSQtolqYFJV1TCOsAgZqw-jLwvw1_Vr"
+        }
+      }
+    },
+    {
+      "code": "P4A",
+      "name": "One generator. Whole estate.",
+      "on": true,
+      "sources": {
+        "9x16": {
+          "drive": "15MpF5SokmBJ0RMA_DDMKyOls5BmRmgOp"
+        }
+      }
+    },
+    {
+      "code": "P5A",
+      "name": "One soloist. No choir.",
+      "on": true,
+      "sources": {
+        "9x16": {
+          "drive": "1RMOJvAMtFzrLBwfXElqHaoRr5tlzKHzm"
+        }
+      }
+    },
+    {
+      "code": "P6A",
+      "name": "Wind feeds a fire.",
+      "on": true,
+      "sources": {
+        "9x16": {
+          "drive": "1q7Ls1y9-1r9DTHE4Isk6hIa-IT2Zj4N3"
+        }
+      }
+    }
+  ]
+}
